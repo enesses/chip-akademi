@@ -1220,6 +1220,26 @@
       "ozet": "Promptlar sayfasına role=status sonuç sayacı eklendi.",
       "neden": null,
       "kim": "otomasyon"
+    },
+    {
+      "tarih": "2026-11-29",
+      "oneri": "Karşılaştırma seçicisinde eşleşen sonuç sayısını ekran okuyucuya duyur",
+      "durum": "birlesti",
+      "pr": 115,
+      "dal": "otomasyon/oneri-2026-11-29-1",
+      "ozet": "Compare seçicisine sonuç sayısını duyuran görünmez role=status bölgesi eklendi.",
+      "neden": null,
+      "kim": "otomasyon"
+    },
+    {
+      "tarih": "2026-11-29",
+      "oneri": "Karşılaştırma seçicisinde Escape önce aramayı temizlesin, ikinci basışta kapatsın",
+      "durum": "birlesti",
+      "pr": 116,
+      "dal": "otomasyon/oneri-2026-11-29-2",
+      "ozet": "Seçicide Escape doluysa aramayı temizliyor, boşsa seçiciyi kapatıyor.",
+      "neden": null,
+      "kim": "otomasyon"
     }
   ]
 }
