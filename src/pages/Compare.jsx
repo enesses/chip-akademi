@@ -78,10 +78,14 @@ export default function Compare() {
 
   useEffect(() => {
     if (!picker) return;
-    const kapat = (e) => { if (e.key === "Escape") setPicker(false); };
+    // Escape: önce yazılan aramayı temizler, arama boşsa seçiciyi kapatır.
+    const kapat = (e) => {
+      if (e.key !== "Escape") return;
+      if (arama) { e.preventDefault(); setArama(""); } else setPicker(false);
+    };
     window.addEventListener("keydown", kapat);
     return () => window.removeEventListener("keydown", kapat);
-  }, [picker]);
+  }, [picker, arama]);
 
   const entries = useMemo(() => items.map(({ kind, id }) => {
     const key = `${kind}:${id}`;
@@ -177,7 +181,7 @@ export default function Compare() {
               <div className="absolute z-20 mt-1 w-80 max-w-[calc(100vw-2rem)] rounded-lg border border-card-border bg-card shadow-xl">
                 <div className="p-2 border-b border-card-border flex items-center gap-2">
                   <Search className="h-3.5 w-3.5 text-muted-foreground" />
-                  <input autoFocus value={arama} onChange={(e) => setArama(e.target.value)} placeholder="Ara…" aria-label="Çip veya tasarım ara"
+                  <input autoFocus value={arama} onChange={(e) => setArama(e.target.value)} placeholder="Ara…" aria-label="Çip veya tasarım ara" aria-keyshortcuts="Escape"
                     className="bg-transparent text-sm outline-none flex-1" />
                 </div>
                 <div className="max-h-80 overflow-y-auto p-1.5" data-testid="secici">
