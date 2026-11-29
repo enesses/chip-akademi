@@ -204,6 +204,9 @@ export default function Compare() {
                   ))}
                   {uygunCipler.length + uygunTasarimlar.length === 0 && <p className="px-2 py-3 text-xs text-muted-foreground">Eşleşen yok.</p>}
                 </div>
+                <p className="sr-only" role="status" aria-live="polite" data-testid="secici-sayac">
+                  {uygunCipler.length + uygunTasarimlar.length === 0 ? "Eşleşen yok" : `${uygunCipler.length + uygunTasarimlar.length} sonuç`}
+                </p>
               </div>
             )}
           </div>
