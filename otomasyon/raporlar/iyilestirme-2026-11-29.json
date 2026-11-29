@@ -1,0 +1,25 @@
+{
+  "ajan": "iyilestirme",
+  "tarih": "2026-11-29",
+  "zaman": "2026-11-29T06:55:08.551Z",
+  "durum": "tamam",
+  "olcumler": {
+    "veri": {
+      "chipSayisi": 67,
+      "fiyatSayisi": 119
+    },
+    "egitim": {
+      "dersSayisi": 13
+    },
+    "erisim": {
+      "altsiz": 0,
+      "etiketsizDugme": 0
+    },
+    "kod": {
+      "dosyaSayisi": 77,
+      "toplamSatir": 18693,
+      "boyutKB": null
+    }
+  },
+  "bulgular": []
+}

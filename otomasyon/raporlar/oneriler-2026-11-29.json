@@ -1,0 +1,35 @@
+{
+  "tarih": "2026-11-29",
+  "oneriler": [
+    {
+      "baslik": "Karşılaştırma seçicisinde eşleşen sonuç sayısını ekran okuyucuya duyur",
+      "neden": "src/pages/Compare.jsx 205. satırdaki 'Eşleşen yok.' metninde role=\"status\" yok ve arama sonucunda kaç çip/tasarım kaldığı duyurulmuyor; Fiyatlar (#111), Modeller (#112) ve Promptlar (#114) sayfalarında bu duyuru zaten var.",
+      "etki": "düşük",
+      "alan": "erişilebilirlik"
+    },
+    {
+      "baslik": "Karşılaştırma seçicisinde Escape önce aramayı temizlesin, ikinci basışta kapatsın",
+      "neden": "Compare.jsx 81. satırdaki belge düzeyi dinleyici Escape'te seçiciyi doğrudan kapatıyor; yazılan arama da kayboluyor. Haberler, Sözlük, Fiyatlar, Modeller ve Promptlar aramalarında Escape yalnızca aramayı temizliyor (#100, #106, #108–#110).",
+      "etki": "düşük",
+      "alan": "arayüz"
+    },
+    {
+      "baslik": "Fiyat okumasında sayfa kesilmesine karşı ikinci kaynak ekle",
+      "neden": "Bugün getdeploying.com/gpus sayfası 72.529 karakterdi ama WebFetch 39.962. karakterde kesti; 121 modelden yalnızca 57'si birebir okunabildi ve yenileme raporunda '64 gelmedi (eski fiyat korundu)' görünüyor. GUNLUK.md'ye model sayfalarından (getdeploying.com/gpus/<model>) hedefli okuma adımı eklemek bu açığı kapatır (korunan dosya: otomasyon/).",
+      "etki": "orta",
+      "alan": "veri"
+    },
+    {
+      "baslik": "Fiyat girdisinde '+N sağlayıcı' gösterimini toplamla karıştırmamak için doğrulama",
+      "neden": "Sayfadaki sağlayıcı sütunu 5 logo + '+N' biçiminde; ilk okumada H100 için 59 (gerçek toplam 64) geldi. veri-isle.mjs saglayici değerini doğrudan yazıyor (149. satır) ve şüpheli fiyat eşiği (>=10 sağlayıcı) bu sayıya bağlı; önceki değerden tam 5 düşük gelen sayılar için uyarı eklenebilir (korunan dosya).",
+      "etki": "orta",
+      "alan": "veri"
+    },
+    {
+      "baslik": "Bellek kartlarına TrendForce'un 2027 NAND sözleşme fiyatı düşüş tahminini ekle",
+      "neden": "src/data/bellek_fiyat.json'daki NAND göstergesi 2026-09-30 tarihli 4Ç 2026 tahmini; TrendForce 19 Kasım'da 2027'de NAND sözleşme fiyatlarının düşmesini beklediğini açıkladı (trendforce.com/presscenter/news/20261119-13314.html). Pazartesi bellek adımında rakamlar kaynaktan doğrulanarak işlenmeli.",
+      "etki": "orta",
+      "alan": "veri"
+    }
+  ]
+}

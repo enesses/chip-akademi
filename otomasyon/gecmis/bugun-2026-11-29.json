@@ -1,0 +1,122 @@
+{
+  "tarih": "2026-11-29",
+  "derlenme": "29 Kasım 2026",
+  "puan": {
+    "etiket": "Kapasite talebi güçlü, sürtünme artıyor",
+    "yorum": "Google'ın SpaceX'ten daha fazla işlem gücü istemesi ve GS Group'un 2,4 GW'lık veri merkezi GPU talebinin sürdüğünü gösteriyor. Buna karşılık ABD kısıtlarının Çin'de 150 milyon $'lık Blackwell iptaline yol açması, Nvidia'daki siyasi tartışma ve veri merkezlerine yerel tepki, büyümenin önündeki sürtünmeyi artırıyor.",
+    "deger": 41
+  },
+  "ozet": [
+    "Hafta sonunun ana teması, AI işlem gücüne olan doymayan talep ile bu talebin önündeki siyasi ve fiziksel engellerin aynı anda büyümesi. Elon Musk, Google'ın SpaceX'ten daha fazla kapasite kiralamak istediğini söyledi; Google zaten yaklaşık 110 bin Nvidia GPU için ayda 920 milyon $ ödüyor. Güney Kore'de GS Group, 2029'a kadar 2,4 GW'a ulaşacak Asya'nın en büyük veri merkezinin temelini attı.",
+    "Madalyonun öbür yüzü Çin'de. ABD'nin uzaktan erişim kuralı ve damıtma engelleri Çinli AI şirketlerinin işlem gücünün yaklaşık %45'ini sildi; Moonshot AI 150 milyon $'lık Blackwell siparişini iptal etti ve model sürüm döngülerinin iki katına çıkabileceği konuşuluyor. Epoch AI tahminleri de Huawei'nin toplam işlem çıktısının Nvidia'nın %4'ünün altında kaldığını gösteriyor.",
+    "Nvidia'da yönetişim tartışması sürüyor: Trump, Huang'ın göreve dönüşünü kendisinin sağladığını söyledi; Huang 3 Aralık'ta Senato Bankacılık Komitesi'nde ihracat denetimleri hakkında ifade verecek. Japonya ise AI yasasına ceza ve siber güvenlik yükümlülükleri ekleyen taslağı açıkladı.",
+    "Altyapı tarafında sürtünme yerelde de büyüyor: ABD'de 41 yerel veri merkezi oylamasının 40'ı kısıtlama yönünde sonuçlandı ve inşaat sektörü yalnızca 2026'da 349 bin yeni işçiye ihtiyaç duyuyor. Embo'nun 110 milyon $'lık tohum turu ise sermayenin fiziksel AI'ya akmaya devam ettiğini gösteriyor."
+  ],
+  "maddeler": [
+    {
+      "baslik": "Musk: Google, SpaceX'ten daha fazla işlem gücü kiralamak istiyor",
+      "detay": "Musk 28 Kasım'da X'te Google'ın ek kapasite istediğini yazdı. Google, ekim 2026–haziran 2029 arasında SpaceX'e ayda 920 milyon $ ödüyor; anlaşma yaklaşık 110 bin Nvidia GPU içeriyor. SpaceX, Starbase ve Arizona'daki yeni süperbilgisayar tesisleri için 74 milyar $'ın üzerinde yatırım planlıyor.",
+      "kategori": "pozitif",
+      "agirlik": 2,
+      "neden": "Hiper ölçekli bulut şirketinin bile kapasite aradığını gösteriyor; GPU talebi güçlü.",
+      "kaynak": "CNBC (Reuters)",
+      "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+    },
+    {
+      "baslik": "ABD kısıtları Çin'in yeni nesil modellerini geciktiriyor; Moonshot 150 milyon $'lık Blackwell siparişini iptal etti",
+      "detay": "Seoul Economic Daily'nin derlemesine göre üçüncü ülke veri merkezlerine uzaktan erişim kuralı ve damıtma engelleri Çinli AI şirketlerinin işlem gücünün yaklaşık %45'ini sildi. Moonshot AI 150 milyon $'lık Blackwell sözleşmesini iptal etti; büyük model sürüm döngüsünün 6 aydan 12 ayın üzerine çıkabileceği belirtiliyor.",
+      "kategori": "negatif",
+      "agirlik": 3,
+      "neden": "Nvidia için sipariş kaybı ve Çin AI ekosisteminde belirgin yavaşlama.",
+      "kaynak": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/economy/2026/11/29/chinas-next-gen-ai-models-hit-delays-as-us-curbs-bite"
+    },
+    {
+      "baslik": "GS Group, Asya'nın en büyük veri merkezinin temelini attı (2,4 GW)",
+      "detay": "Gangwon eyaleti Donghae'deki Doğu Denizi AI Veri Merkezi'nin ilk aşaması 1,2 GW; 2029'a kadar 1,2 GW daha eklenerek toplam 2,4 GW'a ulaşacak. Törene Devlet Başkanı Lee Jae Myung katıldı.",
+      "kategori": "pozitif",
+      "agirlik": 2,
+      "neden": "Asya'da gigavat ölçekli yeni AI altyapısı; çip ve bellek talebini destekler.",
+      "kaynak": "Chosun Ilbo",
+      "url": "https://www.chosun.com/english/market-money-en/2026/11/28/6437ZBZDVBAQTAV5BLFM2ITD6A"
+    },
+    {
+      "baslik": "Fortune: Trump Huang'ın göreve dönüşünü 'anlaşmayla' sağladı; Huang Kongre karşısına çıkıyor",
+      "detay": "Trump, Nvidia yönetim kurulunu Huang'ı geri getirmeye kendisinin ikna ettiğini söyledi; Fortune Nvidia'nın Beyaz Saray balo salonu için 25 milyon $ bağışladığını hatırlattı. Huang, ihracat denetimlerine odaklanacak Senato Bankacılık Komitesi oturumunda ifade verecek.",
+      "kategori": "negatif",
+      "agirlik": 2,
+      "neden": "Yönetişim ve siyasi müdahale tartışması Nvidia üzerinde düzenleyici riski artırıyor.",
+      "kaynak": "Fortune",
+      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports"
+    },
+    {
+      "baslik": "Japonya, yapay zekâ yasasına ceza ve siber güvenlik yükümlülüğü ekliyor",
+      "detay": "Hükümetin AI strateji paneli 27 Kasım'da yasa değişikliği taslağını açıkladı: gelişmiş AI hizmeti sağlayıcıları siber saldırıları önleme önlemleri almak zorunda kalacak; tavsiye, düzeltme emri ve ceza aşamaları getiriliyor. Tasarı 2027 olağan Diyet oturumuna sunulacak.",
+      "kategori": "notr",
+      "agirlik": 2,
+      "neden": "Düzenleme sıkılaşıyor ama Japonya'da AI kullanımını durdurmuyor; uyum maliyeti getiriyor.",
+      "kaynak": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/58131"
+    },
+    {
+      "baslik": "OpenAI, Apple'a karşı dava açtı: ticari sır hırsızlığı ve tedarikçi baskısı",
+      "detay": "OpenAI 27 Kasım'da San Jose federal mahkemesinde karşı dava açarak Apple'ı ticari sırları çalmak ve ortak tedarikçilere OpenAI cihazlarına kapasite vermemeleri için baskı yapmakla suçladı. Apple'ın temmuzdaki davasına yanıt niteliğinde; dava Temmuz 2027'de görülecek.",
+      "kategori": "notr",
+      "agirlik": 1,
+      "neden": "AI donanım rekabetinin tedarik zincirine taşındığını gösteren hukuki çekişme.",
+      "kaynak": "CNN Business",
+      "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit"
+    },
+    {
+      "baslik": "Veri merkezlerine yerel tepki: 41 oylamanın 40'ı kısıtlama yönünde sonuçlandı",
+      "detay": "Ballotpedia verisine göre 3 Kasım'da 10 eyalette 41 yerel veri merkezi tedbiri oylandı; biri hariç tümü kısıtlama ya da karşı yönde çıktı. Gartner 2026'da küresel veri merkezi elektrik tüketiminin %26 artışla 565 TWh'ye ulaşacağını öngörüyor.",
+      "kategori": "negatif",
+      "agirlik": 2,
+      "neden": "Yer ve enerji izinleri AI altyapı yatırımlarının hızını sınırlayabilir.",
+      "kaynak": "Forbes (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/c-staff-know-ai-data-030258538.html"
+    },
+    {
+      "baslik": "AI veri merkezi patlaması inşaat işgücünü zorluyor",
+      "detay": "CNBC'nin Abilene (Teksas) izlenimine göre teknoloji şirketleri elektrikçi ve tesisatçı gibi sınırlı kalifiye işçi havuzu için yarışıyor. Associated Builders and Contractors, sektörün talebe yetişmek için 2026'da 349 bin net yeni işçiye ihtiyaç duyduğunu tahmin ediyor.",
+      "kategori": "negatif",
+      "agirlik": 1,
+      "neden": "İşgücü darboğazı veri merkezi teslim sürelerini uzatabilir.",
+      "kaynak": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+    },
+    {
+      "baslik": "Robotik girişimi Embo, dünya modeli için 110 milyon $ tohum yatırımı aldı",
+      "detay": "Turu Andreessen Horowitz yönetti; Khosla Ventures, DST Global ve Nvidia katıldı. Embo'nun modeli internet videolarıyla dünya modeli olarak ön eğitim alıyor, simülasyonda motor beceri pratiği yapıp insansı robot filosunun deneyimiyle ince ayarlanıyor.",
+      "kategori": "pozitif",
+      "agirlik": 1,
+      "neden": "Fiziksel AI'ya güçlü sermaye akışı; Nvidia'nın da yatırımcı olması ekosistemi büyütüyor.",
+      "kaynak": "The Decoder",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+    },
+    {
+      "baslik": "Epoch AI tahmini: Huawei'nin AI işlem çıktısı Nvidia'nın %4'ünün altında",
+      "detay": "IEEE ComSoc'un aktardığı Eylül 2026 Epoch AI modeline göre 2026'da Huawei 1,5 milyon, Nvidia 5,9 milyon AI işlemcisi üretecek; H100 eşdeğeri çıktı Huawei'de 0,88 milyon, Nvidia'da 23 milyon. EUV erişimi ve yerli HBM arzı başlıca kısıtlar.",
+      "kategori": "notr",
+      "agirlik": 1,
+      "neden": "Çin'in yerli alternatifinin açığı hâlâ büyük; modellenmiş tahmin, denetlenmiş sevkiyat değil.",
+      "kaynak": "IEEE ComSoc Technology Blog",
+      "url": "https://techblog.comsoc.org/2026/11/28/huaweis-ai-challenge-semiconductor-manufacturing-barriers-to-competing-with-nvidia-without-tsmc-or-asml"
+    }
+  ],
+  "yaklasan": [
+    {
+      "tarih": "2026-12-03",
+      "baslik": "Jensen Huang, Senato Bankacılık Komitesi'nde ifade veriyor",
+      "kaynak": "CBS News",
+      "url": "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/"
+    }
+  ],
+  "yontem": {
+    "aciklama": "Puan bir duygu analizi motorundan gelmiyor. Günün öne çıkan gelişmelerini elle üç kategoriye ayırdım ve her birine önem ağırlığı verdim.",
+    "formul": "Puan = 50 + 50 × (Σ ağırlık×işaret ÷ Σ ağırlık)",
+    "isaretler": "pozitif = +1 · nötr = 0 · negatif = −1",
+    "uyari": "Sınıflandırma benim yargım — başka biri aynı haberleri farklı etiketleyip farklı bir puan bulabilir. Sayıyı bir ölçüm değil, gerekçesi açıkta duran bir görüş olarak oku.",
+    "hesap": "Σ ağırlık×işaret = -3 · Σ ağırlık = 17 · Puan = 50 + 50 × -0.18 = 41"
+  }
+}

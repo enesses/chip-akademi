@@ -1,6 +1,6 @@
 {
-  "guncelleme": "2026-11-28T06:57:12.547Z",
-  "tarih": "2026-11-28",
+  "guncelleme": "2026-11-29T06:56:28.382Z",
+  "tarih": "2026-11-29",
   "durum": "dikkat",
   "ajanlar": [
     {
@@ -9,7 +9,7 @@
       "saat": "10:00",
       "calisti": true,
       "durum": "temiz",
-      "zaman": "2026-11-28T06:53:53.946Z"
+      "zaman": "2026-11-29T06:55:08.427Z"
     },
     {
       "id": "iyilestirme",
@@ -17,7 +17,7 @@
       "saat": "10:00",
       "calisti": true,
       "durum": "tamam",
-      "zaman": "2026-11-28T06:53:54.067Z"
+      "zaman": "2026-11-29T06:55:08.551Z"
     },
     {
       "id": "yenileme",
@@ -25,7 +25,7 @@
       "saat": "10:00",
       "calisti": true,
       "durum": "ok",
-      "zaman": "2026-11-28T06:53:53.450Z"
+      "zaman": "2026-11-29T06:55:07.956Z"
     },
     {
       "id": "gelistirme",
@@ -33,7 +33,7 @@
       "saat": "10:00",
       "calisti": true,
       "durum": "degisiklik-yok",
-      "zaman": "2026-11-28T06:54:11.507Z"
+      "zaman": "2026-11-29T06:55:26.489Z"
     }
   ],
   "dikkat": [
@@ -45,73 +45,38 @@
   ],
   "oneriler": [
     {
-      "baslik": "Karşılaştırma seçicisinde aramayı Türkçe karakter duyarsız yap",
-      "neden": "src/pages/Compare.jsx:127-129 aramada yalnızca toLocaleLowerCase('tr') kullanıyor; Sözlük (src/data/glossary.js → sadelestir) ve Haberler aksan/Türkçe harf duyarsız arıyor. 'tasarim' yazan kullanıcı 'Tasarımım' adlı tasarımı bulamıyor.",
-      "etki": "düşük",
-      "alan": "arayüz"
-    },
-    {
-      "baslik": "Promptlar'da gösterilen prompt sayısını ekran okuyucuya duyur",
-      "neden": "src/pages/Promptlar.jsx arama/kategori değişince sonuç sayısını bildiren role=status öğesi yok; Fiyatlar (Prices.jsx:233), Modeller (Modeller.jsx:115) ve Sözlük (Glossary.jsx:29) bunu yapıyor.",
+      "baslik": "Karşılaştırma seçicisinde eşleşen sonuç sayısını ekran okuyucuya duyur",
+      "neden": "src/pages/Compare.jsx 205. satırdaki 'Eşleşen yok.' metninde role=\"status\" yok ve arama sonucunda kaç çip/tasarım kaldığı duyurulmuyor; Fiyatlar (#111), Modeller (#112) ve Promptlar (#114) sayfalarında bu duyuru zaten var.",
       "etki": "düşük",
       "alan": "erişilebilirlik"
     },
     {
-      "baslik": "Karşılaştırma seçicisinde bulunan sonuç sayısını duyur ve boş sonucu belirt",
-      "neden": "src/pages/Compare.jsx seçici listesinde (data-testid='secici') eşleşme yoksa hiçbir metin görünmüyor; kullanıcı boş bir kutu görüyor.",
+      "baslik": "Karşılaştırma seçicisinde Escape önce aramayı temizlesin, ikinci basışta kapatsın",
+      "neden": "Compare.jsx 81. satırdaki belge düzeyi dinleyici Escape'te seçiciyi doğrudan kapatıyor; yazılan arama da kayboluyor. Haberler, Sözlük, Fiyatlar, Modeller ve Promptlar aramalarında Escape yalnızca aramayı temizliyor (#100, #106, #108–#110).",
       "etki": "düşük",
       "alan": "arayüz"
     },
     {
-      "baslik": "Az sağlayıcılı modellerde büyük fiyat sıçramasına 'az veri' notu ekle",
-      "neden": "Bugünkü fiyat okumasında Nvidia GH200 %32 (7 sağlayıcı), RTX 4000 Ada %42 (9 sağlayıcı) oynadı; betiğin şüpheli eşiği yalnızca ≥10 sağlayıcıyı kapsıyor, bu hareketler kullanıcıya gerçek trend gibi görünüyor.",
+      "baslik": "Fiyat okumasında sayfa kesilmesine karşı ikinci kaynak ekle",
+      "neden": "Bugün getdeploying.com/gpus sayfası 72.529 karakterdi ama WebFetch 39.962. karakterde kesti; 121 modelden yalnızca 57'si birebir okunabildi ve yenileme raporunda '64 gelmedi (eski fiyat korundu)' görünüyor. GUNLUK.md'ye model sayfalarından (getdeploying.com/gpus/<model>) hedefli okuma adımı eklemek bu açığı kapatır (korunan dosya: otomasyon/).",
       "etki": "orta",
       "alan": "veri"
     },
     {
-      "baslik": "Bellek sözleşme fiyatlarını yenile",
-      "neden": "src/data/bellek_fiyat.json'daki 7 göstergeden 6'sı Eylül 2026 veya öncesine ait (en yenisi 2026-11-18); pazartesi TrendForce taramasında güncellenmeli.",
+      "baslik": "Fiyat girdisinde '+N sağlayıcı' gösterimini toplamla karıştırmamak için doğrulama",
+      "neden": "Sayfadaki sağlayıcı sütunu 5 logo + '+N' biçiminde; ilk okumada H100 için 59 (gerçek toplam 64) geldi. veri-isle.mjs saglayici değerini doğrudan yazıyor (149. satır) ve şüpheli fiyat eşiği (>=10 sağlayıcı) bu sayıya bağlı; önceki değerden tam 5 düşük gelen sayılar için uyarı eklenebilir (korunan dosya).",
+      "etki": "orta",
+      "alan": "veri"
+    },
+    {
+      "baslik": "Bellek kartlarına TrendForce'un 2027 NAND sözleşme fiyatı düşüş tahminini ekle",
+      "neden": "src/data/bellek_fiyat.json'daki NAND göstergesi 2026-09-30 tarihli 4Ç 2026 tahmini; TrendForce 19 Kasım'da 2027'de NAND sözleşme fiyatlarının düşmesini beklediğini açıkladı (trendforce.com/presscenter/news/20261119-13314.html). Pazartesi bellek adımında rakamlar kaynaktan doğrulanarak işlenmeli.",
       "etki": "orta",
       "alan": "veri"
     }
   ],
-  "uygulanan": [
-    {
-      "tarih": "2026-11-28",
-      "oneri": "Karşılaştırma seçicisinde aramayı Türkçe karakter duyarsız yap",
-      "durum": "birlesti",
-      "pr": 113,
-      "dal": "otomasyon/oneri-2026-11-28-1",
-      "ozet": "Compare seçici araması sadelestir() ile Türkçe harf ve aksan duyarsız oldu.",
-      "neden": null,
-      "kim": "otomasyon"
-    },
-    {
-      "tarih": "2026-11-28",
-      "oneri": "Promptlar'da gösterilen prompt sayısını ekran okuyucuya duyur",
-      "durum": "birlesti",
-      "pr": 114,
-      "dal": "otomasyon/oneri-2026-11-28-2",
-      "ozet": "Promptlar sayfasına role=status sonuç sayacı eklendi.",
-      "neden": null,
-      "kim": "otomasyon"
-    }
-  ],
+  "uygulanan": [],
   "uygulananSon": [
-    {
-      "oneri": "Haberler'e kaynak türü süzgeci ekle (Bugün maddeleri / Ek haberler)",
-      "durum": "acik",
-      "pr": 89,
-      "tarih": "2026-11-14",
-      "kim": "otomasyon"
-    },
-    {
-      "oneri": "Bugün sayfasından günün ek haberlerine bağlantı ver",
-      "durum": "acik",
-      "pr": 90,
-      "tarih": "2026-11-14",
-      "kim": "otomasyon"
-    },
     {
       "oneri": "Yaklaşan olaylarda isteğe bağlı saat ve saat dilimini göster",
       "durum": "acik",
@@ -524,7 +489,7 @@
       },
       "kod": {
         "dosyaSayisi": 77,
-        "toplamSatir": 18688,
+        "toplamSatir": 18693,
         "boyutKB": null
       }
     },
@@ -536,17 +501,17 @@
       {
         "ad": "Fiyat verisi",
         "durum": "ok",
-        "detay": "bu çalıştırmada güncellendi — 105 model güncellendi, 0 yeni, 0 kataloğa bağlandı, 14 gelmedi (eski fiyat korundu)"
+        "detay": "bu çalıştırmada güncellendi — 55 model güncellendi, 0 yeni, 0 kataloğa bağlandı, 64 gelmedi (eski fiyat korundu)"
       },
       {
         "ad": "Bugün sayfası",
         "durum": "ok",
-        "detay": "bu çalıştırmada güncellendi — 10 madde, puan 40, 3 yaklaşan olay; haber akışına +10"
+        "detay": "bu çalıştırmada güncellendi — 10 madde, puan 41, 1 yaklaşan olay; haber akışına +10"
       },
       {
         "ad": "Haber akışı",
         "durum": "ok",
-        "detay": "+7 haber (akışta 396); bugün toplam 17"
+        "detay": "+6 haber (akışta 398); bugün toplam 16"
       },
       {
         "ad": "Derleme",
@@ -583,11 +548,6 @@
     ]
   },
   "gecmis": [
-    {
-      "tarih": "2026-11-13",
-      "durum": "dikkat",
-      "dikkat": 1
-    },
     {
       "tarih": "2026-11-14",
       "durum": "dikkat",
@@ -650,6 +610,11 @@
     },
     {
       "tarih": "2026-11-28",
+      "durum": "dikkat",
+      "dikkat": 1
+    },
+    {
+      "tarih": "2026-11-29",
       "durum": "dikkat",
       "dikkat": 1
     }

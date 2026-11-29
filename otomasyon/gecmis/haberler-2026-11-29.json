@@ -1,0 +1,75 @@
+{
+  "tarih": "2026-11-29",
+  "haberler": [
+    {
+      "baslik": "DeepMind'ın 'Humanity's First Exam' testi: en iyi modeller tekrarlı denemelerde basit görevlerde hata yapıyor",
+      "detay": "Google DeepMind 18 modeli zirve performans yerine güvenilirlik açısından ölçtü; en iyi modeller neredeyse her görev ailesini en az bir kez çözse de hiçbiri tüm tekrar ve varyasyonlarda hatasız kalamadı.",
+      "kaynak": "The Decoder",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "yayin": "2026-11-28",
+      "konular": [
+        "yapay-zeka"
+      ],
+      "kategori": "notr"
+    },
+    {
+      "baslik": "Leipzig Üniversitesi için AI veri merkezi inşaatı başladı",
+      "detay": "KIRZL adlı tesis yaklaşık 53 milyon € yatırımla 2029 yazında açılacak; 1,4 MW BT kapasitesi modüler tasarımla 4,4 MW'a çıkarılabilecek ve atık ısı bölgesel ısıtmaya verilecek.",
+      "kaynak": "DatacenterDynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "yayin": "2026-11-28",
+      "konular": [
+        "veri-merkezi"
+      ],
+      "kategori": "pozitif"
+    },
+    {
+      "baslik": "Reuters: Zhipu'nun GLM-5.5 modeli 2027'nin ilk çeyreğine kayabilir",
+      "detay": "Kasımda çıkması planlanan GLM-5.5, güçlendirilen damıtma engelleri ve işlem gücü kısıtları nedeniyle gecikti; Moonshot'ın sürüm aralığının 6 aydan bir yıla uzayabileceği belirtiliyor.",
+      "kaynak": "Techlife News (Reuters)",
+      "url": "https://www.magzter.com/stories/technology/Techlife-News/CHINESE-AI-FACE-DEVELOPERS-NEW-PRESSURE-ON-CHIPS-AND-MODEL-TRAINING",
+      "yayin": "2026-11-28",
+      "konular": [
+        "yapay-zeka",
+        "politika"
+      ],
+      "kategori": "negatif"
+    },
+    {
+      "baslik": "Fortune: Çin'in dağınık AI kadrosu tek bir ABD laboratuvarından daha zor yenilir",
+      "detay": "Fortune yorumu, ABD'de sınır modellerin esasen OpenAI, Anthropic ve Google arasında yarıştığını; Çin'in ise DeepSeek, ByteDance, Meituan ve Xiaomi gibi geniş bir oyuncu tabanına dayandığını savunuyor.",
+      "kaynak": "Fortune",
+      "url": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
+      "yayin": "2026-11-28",
+      "konular": [
+        "yapay-zeka",
+        "pazar"
+      ],
+      "kategori": "notr"
+    },
+    {
+      "baslik": "Lam Research: Hindistan çip üretim kapasitesini ve yetenek havuzunu hızla büyütmeli",
+      "detay": "Lam Research Hindistan yöneticisi Rangesh Raghavan, sektörün on yılın sonuna kadar 1 milyondan fazla ek çalışana ihtiyaç duyacağını, Hindistan'ın yılda 5 milyonun üzerinde mühendis mezun ettiğini ama alan uzmanlığının eksik olduğunu söyledi.",
+      "kaynak": "ETElectronicsWorld",
+      "url": "https://electronics.economictimes.indiatimes.com/news/semiconductors/india-needs-to-ramp-up-chipmaking-capacity-build-semiconductor-talent-pool-lam-researchs-raghavan/136222983",
+      "yayin": "2026-11-27",
+      "konular": [
+        "cip",
+        "politika"
+      ],
+      "kategori": "notr"
+    },
+    {
+      "baslik": "SemiAnalysis GDPx: GPT-6.2 Sol, Claude Opus 5.5'e beşte bir maliyetle yaklaştı",
+      "detay": "SemiAnalysis'in ölçütünde GPT-6.2 Sol görev başına 9,22 $ ile %11,5 puan alırken Claude Opus 5.5 51,87 $ ile yarım puan önde kaldı; yazılım mühendisliği testlerinde ise Claude Fable 5.2 %24,4 ile GPT-6.2 Astra'nın (%13,3) yaklaşık 1,8 katı skor aldı.",
+      "kaynak": "TIKR (SemiAnalysis verisi)",
+      "url": "https://www.tikr.com/blog/bad-news-for-anthropic-openai-nearly-matches-claude-opus-5-5-at-under-a-fifth-of-the-cost-per-semianalysis",
+      "yayin": "2026-11-28",
+      "konular": [
+        "yapay-zeka",
+        "pazar"
+      ],
+      "kategori": "notr"
+    }
+  ]
+}
